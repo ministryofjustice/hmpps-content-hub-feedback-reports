@@ -65,6 +65,7 @@ generic-service:
     groups:
       - digital_staff_and_mojo
       - prisons
+      - internal
 
 generic-prometheus-alerts:
   targetApplication: hmpps-content-hub-feedback-reports
