@@ -30,7 +30,7 @@
     "npm": "^11 || ^12"
   },
   "dependencies": {
-    "@aws-sdk/client-sqs": "^3.1178.0",
+    "@aws-sdk/client-sqs": "^3.1185.0",
     "@ministryofjustice/frontend": "^11.1.0",
     "@ministryofjustice/hmpps-auth-clients": "3.1.0",
     "@ministryofjustice/hmpps-azure-telemetry": "^1.3.0",
@@ -71,7 +71,7 @@
     "@ministryofjustice/frontend-types": "2.1.0",
     "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
     "@ministryofjustice/hmpps-precommit-hooks": "3.1.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@tsconfig/node26": "^26.0.2",
     "@types/bunyan": "^1.8.11",
     "@types/bunyan-format": "^0.2.9",
@@ -88,7 +88,7 @@
     "@types/passport-oauth2": "^1.8.0",
     "@types/superagent": "^8.1.11",
     "@types/supertest": "^7.2.1",
-    "audit-ci": "^7.1.0",
+    "audit-ci": "^7.1.1",
     "aws-sdk-client-mock": "^4.1.0",
     "del": "8.0.1",
     "esbuild": "^0.28.2",
@@ -99,18 +99,18 @@
     "jest-html-reporter": "^4.4.3",
     "jest-junit": "^17.0.0",
     "jsonwebtoken": "^9.0.3",
-    "lint-staged": "^17.6.2",
-    "nock": "^15.0.6",
+    "lint-staged": "^17.6.3",
+    "nock": "^15.0.7",
     "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
   },
   "overrides": {
     "@opentelemetry/core": "^2.12.1",
-    "@opentelemetry/instrumentation-http": "0.223.2",
-    "glob": "^14.0.6",
+    "@opentelemetry/instrumentation-http": "0.302.0",
+    "glob": "^14.0.7",
     "minimatch@9 || 10 || 11": "^11.0.1",
     "cross-spawn": "^7.1.2",
-    "tar": "^8.0.5"
+    "tar": "^8.1.3"
   }
 }
